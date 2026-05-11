@@ -1,0 +1,22 @@
+# KHÔNG bao giờ commit user database lên Git
+users.json
+
+# Biến môi trường
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
